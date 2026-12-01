@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://xiaosang.cc/raytracing-demo/">▶ 在线体验</a>
+  <a href="https://tools.xiaosang.cc/raytracing-demo/">▶ 在线体验</a>
   ·
   <a href="https://holynova.github.io/raytracing-demo/">GitHub Pages 镜像</a>
   ·
